@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/validator-inventory",
+    "description": "Package validator-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ValidatorInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/string": "^7.0",
+        "symfony/yaml": "^7.0",
+        "symfony/symfony": "^6.3",
+        "webmozart/assert": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "rector/rector": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
